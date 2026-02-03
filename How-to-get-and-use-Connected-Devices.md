@@ -55,7 +55,7 @@ public class OnlyControlDemo {
             return;
         }
 
-        // Motor Connected To Port A (Otherwise this code throw Errors)
+        // Motor Connected To Port A (Otherwise this code could throw Errors)
         Motor motor = new Motor(hub,Port.A)
         motor.getControl().setPosition(0).send();
 
