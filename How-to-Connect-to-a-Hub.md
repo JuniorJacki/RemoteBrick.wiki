@@ -24,7 +24,7 @@ public class DirectDemo {
         System.out.println("Connected – Battery: " + hub.getBatteryPercentage() + "%");
 
         hub.getControl.display().text("Hello Java!").send();
-        hub.getControl.playTone(800, 300);
+        hub.getControl.playTone(800, 300).send();
 
         // … do whatever you want …
 
